@@ -338,7 +338,6 @@ def linear_search(a, key):
     for i in range(len(a)):
         if a[i] == key:
             return i
- 
     return -1
  
  
@@ -853,7 +852,6 @@ def kruskal(n, edges):
  
     return result
  
- 
 # ---------------- MAIN PROGRAM ----------------
  
 N = int(input("Enter number of vertices (numbered 0 to n-1): "))
@@ -908,8 +906,6 @@ def knapsack(weights, values, W):
             w -= weights[i - 1]
  
     return dp[n][W], chosen[::-1]
- 
- 
 # Main program
 weights = list(map(int, input("Enter weights (space separated): ").split()))
 values = list(map(int, input("Enter values  (space separated): ").split()))
